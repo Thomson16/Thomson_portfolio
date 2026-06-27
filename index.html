@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thomson — Data Scientist & Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body data-theme="dark">
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-content">
+      <div class="pre-logo">Thomson<span>.</span></div>
+      <div class="pre-bar">
+        <div class="pre-bar-fill"></div>
+      </div>
+      <p class="pre-pct">Loading portfolio...</p>
+    </div>
+  </div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- SCROLL PROGRESS -->
+  <div id="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">
+    <span class="logo-initial">M.</span>Thomson<span>.</span>
+</div>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#certs">Certifications</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="nav-right">
+      <button id="theme-toggle" title="Toggle Theme">🌙</button>
+      <button class="menu-btn" id="menuBtn">☰</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <canvas id="hero-canvas"></canvas>
+
+    <div class="hero-gradient"></div>
+
+    <div class="hero-content reveal">
+      <div class="eyebrow">Portfolio / 2026</div>
+
+      <h1>
+        Hi, I'm <span>Thomson</span><br>
+        I build with <span class="accent">Data & Code.</span>
+      </h1>
+
+      <div class="hero-role">
+        MCA Student · Aspiring Data Scientist · Python & Web Developer
+        <span class="cursor-blink">&nbsp;</span>
+      </div>
+
+      <p class="hero-tagline">
+        Turning data into insights and ideas into impactful digital solutions —
+        one model, one interface, one project at a time.
+      </p>
+
+      <div class="hero-loc">
+        <span class="live-dot"></span>
+        Tamil Nadu, India · Open to Opportunities
+      </div>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects →</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-card reveal">
+      <div class="code-card">
+        <div class="code-top">
+          <span></span><span></span><span></span>
+        </div>
+        <pre>
+const thomson = {
+  role: "Data Scientist",
+  skills: ["Python", "ML", "Web"],
+  goal: "Build useful tech",
+  location: "Tamil Nadu"
+};
+        </pre>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="line"></div>
+      SCROLL
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="section-head reveal">
+      <div class="eyebrow">01 · About</div>
+      <h2>Hello, I'm Thomson.</h2>
+      <p>Computer science learner, data enthusiast, and creative developer.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I'm a passionate MCA student with a strong interest in Data Science,
+          Machine Learning, Python development, and web technologies.
+        </p>
+
+        <p>
+          I enjoy solving real-world problems through technology and building
+          projects that create value for society. My goal is to become a skilled
+          Data Scientist and Software Professional while continuously learning
+          emerging tools and techniques.
+        </p>
+
+        <p>
+          Beyond data, I have hands-on experience in web development, UI/UX design,
+          and digital marketing. I love turning ideas into practical applications
+          that improve user experience and business outcomes.
+        </p>
+      </div>
+
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <div class="num">5+</div>
+          <div class="lbl">Projects Built</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="num">3+</div>
+          <div class="lbl">Certifications</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="num">10+</div>
+          <div class="lbl">Tools & Frameworks</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="num">MCA</div>
+          <div class="lbl">Currently Pursuing</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="section-head reveal">
+      <div class="eyebrow">02 · Education</div>
+      <h2>Academic Background</h2>
+    </div>
+
+    <div class="timeline reveal">
+      <div class="t-item">
+        <div class="tag">In Progress</div>
+        <h3>Master of Computer Applications (MCA)</h3>
+        <div class="org">Currently Pursuing</div>
+        <p>
+          Focused on software development, data science, machine learning,
+          databases, and modern computing technologies.
+        </p>
+      </div>
+
+      <div class="t-item">
+        <div class="tag">Completed</div>
+        <h3>B.Sc. Computer Science</h3>
+        <div class="org">Bachelor's Degree</div>
+        <p>
+          Built a strong foundation in programming, databases, algorithms,
+          computer networks, and web development.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="section-head reveal">
+      <div class="eyebrow">03 · Skills</div>
+      <h2>What I Work With</h2>
+      <p>
+        A toolkit spanning programming, data science, databases,
+        and modern web development.
+      </p>
+    </div>
+
+    <div class="skills-grid reveal">
+      <div class="skill-card">
+        <h4>Programming</h4>
+        <div class="chip-row">
+          <span class="chip">Python</span>
+          <span class="chip">Java</span>
+          <span class="chip">C</span>
+          <span class="chip">C++</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h4>Data Science</h4>
+        <div class="chip-row">
+          <span class="chip">Pandas</span>
+          <span class="chip">NumPy</span>
+          <span class="chip">Matplotlib</span>
+          <span class="chip">Scikit-Learn</span>
+          <span class="chip">Machine Learning</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h4>Databases</h4>
+        <div class="chip-row">
+          <span class="chip">MySQL</span>
+          <span class="chip">MongoDB</span>
+          <span class="chip">SQLite</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h4>Web Development</h4>
+        <div class="chip-row">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">ReactJS</span>
+          <span class="chip">Bootstrap</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h4>Tools</h4>
+        <div class="chip-row">
+          <span class="chip">Git</span>
+          <span class="chip">GitHub</span>
+          <span class="chip">Figma</span>
+          <span class="chip">Streamlit</span>
+          <span class="chip">Django</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certs" class="section">
+    <div class="section-head reveal">
+      <div class="eyebrow">04 · Certifications</div>
+      <h2>Credentials</h2>
+    </div>
+
+    <div class="certs-grid reveal">
+      <div class="cert-card">
+        <div class="cert-icon">UX</div>
+        <div>
+          <h4>UI/UX Professional Certification</h4>
+          <p>Design fundamentals and user-centered practice.</p>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-icon">AI</div>
+        <div>
+          <h4>Cursor AI VibeCode Mastery</h4>
+          <p>AI-assisted development workflow.</p>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-icon">PY</div>
+        <div>
+          <h4>Python Programming Internship</h4>
+          <p>Applied Python development internship.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="section-head reveal">
+      <div class="eyebrow">05 · Experience</div>
+      <h2>Where I've Worked</h2>
+    </div>
+
+    <div class="timeline reveal">
+      <div class="t-item">
+        <div class="tag">Digital Marketing & Office Management</div>
+        <h3>Happy Folks International Preschool</h3>
+        <div class="org">Digital Presence & Operations</div>
+
+        <ul>
+          <li>Handled social media marketing and content creation.</li>
+          <li>Supported website management and digital branding.</li>
+          <li>Created posters, admission content, and school promotion materials.</li>
+          <li>Improved online presence through creative digital strategies.</li>
+        </ul>
+      </div>
+
+      <div class="t-item">
+        <div class="tag">Internship</div>
+        <h3>Python Programming Intern</h3>
+        <div class="org">Kaashiv Infotech, Chennai</div>
+
+        <ul>
+          <li>Developed and tested Python-based applications.</li>
+          <li>Improved problem-solving skills through coding tasks.</li>
+          <li>Gained exposure to software development workflow.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="section-head reveal">
+      <div class="eyebrow">06 · Projects</div>
+      <h2>Featured Work</h2>
+      <p>
+        A selection of projects spanning machine learning,
+        full-stack platforms, and education technology.
+      </p>
+    </div>
+
+    <div class="projects-grid reveal">
+      <div class="proj-card" data-project="p1">
+        <div class="proj-num">01</div>
+        <h3>Portfolio Builder Platform</h3>
+        <p>
+          A platform that allows users to create professional portfolios
+          without writing a single line of code.
+        </p>
+        <div class="tech-list">
+          <span>Node.js</span>
+          <span>Express</span>
+          <span>SQLite</span>
+          <span>EJS</span>
+        </div>
+        <div class="proj-view">View details →</div>
+      </div>
+
+      <div class="proj-card" data-project="p2">
+        <div class="proj-num">02</div>
+        <h3>AI Job Recommendation System</h3>
+        <p>
+          A Machine Learning-based system that recommends jobs to users
+          based on skills and interests.
+        </p>
+        <div class="tech-list">
+          <span>Python</span>
+          <span>TF-IDF</span>
+          <span>ML</span>
+          <span>Streamlit</span>
+        </div>
+        <div class="proj-view">View details →</div>
+      </div>
+
+      <div class="proj-card" data-project="p3">
+        <div class="proj-num">03</div>
+        <h3>Student Performance Prediction</h3>
+        <p>
+          Predicts academic performance outcomes using Machine Learning
+          algorithms trained on student data.
+        </p>
+        <div class="tech-list">
+          <span>Python</span>
+          <span>Pandas</span>
+          <span>Regression</span>
+          <span>ML</span>
+        </div>
+        <div class="proj-view">View details →</div>
+      </div>
+
+      <div class="proj-card" data-project="p4">
+        <div class="proj-num">04</div>
+        <h3>Smart Career & Education Platform</h3>
+        <p>
+          A SaaS platform helping students with career guidance,
+          skill tracking, and learning recommendations.
+        </p>
+        <div class="tech-list">
+          <span>SaaS</span>
+          <span>AI</span>
+          <span>Career</span>
+          <span>Education</span>
+        </div>
+        <div class="proj-view">View details →</div>
+      </div>
+
+      <div class="proj-card" data-project="p5">
+        <div class="proj-num">05</div>
+        <h3>International Preschool Website</h3>
+        <p>
+          A professional educational website featuring admin,
+          teacher, and parent dashboards.
+        </p>
+        <div class="tech-list">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Dashboard</span>
+        </div>
+        <div class="proj-view">View details →</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-box">
+      <button class="modal-close">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- RESUME -->
+  <section id="resume" class="section">
+    <div class="resume-box reveal">
+      <div>
+        <h3>Want the full picture?</h3>
+        <p>
+          Download my resume for a complete overview of my education,
+          skills, projects, and experience.
+        </p>
+      </div>
+
+      <a href="assets/resume/Thomson_Resume.pdf" download class="btn btn-primary">
+        Download Resume ↓
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="section-head reveal">
+      <div class="eyebrow">07 · Contact</div>
+      <h2>Let's Build Something</h2>
+      <p>
+        Open to opportunities, collaborations, and conversations about
+        data, code, and design.
+      </p>
+    </div>
+
+    <div class="contact-wrap reveal">
+      <div class="contact-info">
+        <h3>Contact Details</h3>
+
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:sonthomson791@gmail.com">
+            <span class="ic">✉</span>
+            sonthomson791@gmail.com
+          </a>
+
+          <a class="contact-link" href="tel:+919976732088">
+            <span class="ic">📞</span>
+            +91 99767 32088
+          </a>
+
+          <a class="contact-link" href="#" target="_blank">
+            <span class="ic">in</span>
+            linkedin.com/in/thomson
+          </a>
+
+          <a class="contact-link" href="#" target="_blank">
+            <span class="ic">gh</span>
+            github.com/thomson
+          </a>
+
+          <a class="contact-link" href="#">
+            <span class="ic">📍</span>
+            Tamil Nadu, India
+          </a>
+        </div>
+      </div>
+
+      <form id="contact-form">
+        <input type="text" placeholder="Your name" required />
+        <input type="email" placeholder="Your email" required />
+        <textarea placeholder="Your message" required></textarea>
+
+        <button type="submit" class="btn btn-primary">
+          Send Message →
+        </button>
+
+        <div class="form-status" id="form-status"></div>
+      </form>
+    </div>
+  </section>
+  <section class="thomson-ai" id="thomson-ai">
+
+    <div class="ai-container">
+
+        <div class="ai-left">
+
+            <h5>POWERED BY AI</h5>
+
+            <h2>Meet Thomson AI</h2>
+
+            <p>
+                Welcome! I'm Thomson AI, your virtual assistant.
+                Ask me anything about Thomson's skills, projects,
+                education, certifications, or experience.
+            </p>
+
+            <div class="ai-features">
+
+                <div class="feature">
+                    💼 Portfolio Guide
+                </div>
+
+                <div class="feature">
+                    📊 Explain Projects
+                </div>
+
+                <div class="feature">
+                    🎓 Education Details
+                </div>
+
+                <div class="feature">
+                    💻 Technical Skills
+                </div>
+
+                <div class="feature">
+                    📄 Resume Assistant
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="ai-right">
+
+            <div class="chat-box" id="chatBox">
+
+                <div class="bot-msg">
+                    👋 Hello! I'm Thomson AI.
+                    <br><br>
+                    Ask me about:
+                    <br>
+                    • Skills
+                    <br>
+                    • Projects
+                    <br>
+                    • Resume
+                    <br>
+                    • Experience
+                </div>
+
+            </div>
+
+            <div class="chat-input">
+
+                <input
+                type="text"
+                id="userInput"
+                placeholder="Ask Thomson AI...">
+
+                <button id="sendBtn">
+                    Send
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Thomson — Designed & built with curiosity for data and code.</p>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button id="back-to-top" title="Back to top">↑</button>
+
+  <!-- THREE JS CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- JS FILES -->
+  <script src="js/three-scene.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
